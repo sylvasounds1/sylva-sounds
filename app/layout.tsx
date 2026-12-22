@@ -83,9 +83,11 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
 
         <Script
           id="aisensy-wa-widget"
-          src="https://d3mkw6s8thqya7.cloudfront.net/integration-plugin.js"
+          src="https://d3mkw6s8thqya7.cloudfront.net/2.0.2/integration-plugin.js"
+          integrity="sha384-quBor6vAa3dfvXj2aiOyOs18/o5XjyWSYjI0s2hkMxedOi32cB5t6bNHaikbPTvf"
+          crossOrigin="anonymous"
           strategy="afterInteractive"
-          {...({ "widget-id": "aabzdf" } as any)}
+          {...({ "widget-id": "aabzab" } as any)}
         />
       </body>
     </html>
