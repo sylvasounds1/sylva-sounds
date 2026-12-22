@@ -80,6 +80,13 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <MiniPlayer />
           </SmoothScroll>
         </AudioProvider>
+
+        <script
+          type="text/javascript"
+          src="https://d3mkw6s8thqya7.cloudfront.net/integration-plugin.js"
+          id="aisensy-wa-widget"
+          widget-id="aabzdf"
+        />
       </body>
     </html>
   );
