@@ -81,11 +81,11 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           </SmoothScroll>
         </AudioProvider>
 
-        <script
-          type="text/javascript"
-          src="https://d3mkw6s8thqya7.cloudfront.net/integration-plugin.js"
+        <Script
           id="aisensy-wa-widget"
-          widget-id="aabzdf"
+          src="https://d3mkw6s8thqya7.cloudfront.net/integration-plugin.js"
+          strategy="afterInteractive"
+          {...({ "widget-id": "aabzdf" } as any)}
         />
       </body>
     </html>
